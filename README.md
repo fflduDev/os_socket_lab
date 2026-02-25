@@ -9,12 +9,9 @@ Using the provided `.c` source files, complete the following exercises to explor
 Compile both the server and client programs. Open two separate shell sessions and run them simultaneously, starting the server first, then the client. Capture and display the output from both terminals.
 
 ---
+ 
 
-## Part B — *(See Instructor Notes)*
-
----
-
-## Part C — Modifications
+## Part B — Modifications
 
 Make the following changes to the source code. Remember to recompile both programs after making any modifications.
 
@@ -39,7 +36,7 @@ This will display both processes along with their PIDs. Capture a screenshot of 
 
 ## Part D — Code Walkthrough Document
 
-In a separate document, write a descriptive paragraph for each program (server and client) explaining what is happening line by line in the code. Focus on clarity — describe the purpose of each major section, what system calls are being made, and why.
+In a separate document, write a code review for each program (server and client) that describes the purpose of each major section, what system calls are being made, and why.
 
 ---
 
